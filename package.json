@@ -1,0 +1,34 @@
+{
+  "name": "oklch-palette-contrast-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js (ESM) CLI to convert hex colors to OKLCH, generate 11-step perceptual CSS variable ramps, and audit WCAG 2.2 contrast ratios offline.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "bin": {
+    "oklch-palette-contrast-cli": "bin/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "oklch",
+    "palette",
+    "wcag",
+    "contrast",
+    "css-variables",
+    "design-tokens",
+    "cli",
+    "zero-dependency"
+  ],
+  "author": "Maicol Ortiz / Universo MAO AI",
+  "license": "MIT",
+  "homepage": "https://tools.universomaoai.com/tools/palette-hue-mv3/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/maicolortz/oklch-palette-contrast-cli.git"
+  },
+  "dependencies": {}
+}
